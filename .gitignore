@@ -1,6 +1,30 @@
-# mdk project
-/mdk/*
-!/mdk/*.uvprojx
+# Keil 编译产生的中间文件和文件夹
+Objects/
+Listings/
+DebugConfig/
+RTE/
 
-# ugreen nas sync
+# Keil 的编译输出文件
+*.o
+*.d
+*.crf
+*.dep
+*.htm
+*.lnp
+*.map
+*.axf
+*.hex
+*.bin
+*.sct
+*.bak
+
+# Keil 用户界面配置文件（不同电脑打开会变，不用传）
+*.uvguix.*
+*.uvoptx
+
+# 原有的过滤规则
+/mdk/*
 **/@eaDir
+
+# VS Code 自己的配置
+.vscode/
